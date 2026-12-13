@@ -1,7 +1,7 @@
-# DataNature_Calendula
+# Calenova
 
-DataNature - Calendula is a student project developed as part of the Ecological Systems Modeling Lab at Braude College of Engineering.
+Calenova is a student project developed by the DataNature team as part of the Ecological Systems Modeling Lab at Braude College of Engineering.
 
-Our goal is to help farmers determine the most suitable time to sow Calendula officinalis by combining environmental data with findings from academic research.
+Our goal is to help farmers identify suitable sowing periods for Calendula officinalis by combining environmental data with academic research.
 
-The project focuses on real agricultural fields, taking into account environmental factors such as temperature, soil moisture, and rainfall.
+The project focuses on two agricultural fields in the Hula Valley and Mount Kamon, taking into account temperature, soil moisture, and rainfall.
